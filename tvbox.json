@@ -86,7 +86,7 @@
     {
       "name": "精选直播-CCTV全套卫视",
       "type": 0,
-      "url": "https://fastly.jsdelivr.net/gh/CyberStone666/tv-live-sources@1a3d2f9fc541ba04f67ac34145880ca1e29a69fb/tv_live.m3u",
+      "url": "https://fastly.jsdelivr.net/gh/CyberStone666/tv-live-sources@4e65be934c7af0405f857538be38238c0ae76002/tv_live.m3u",
       "epg": "https://dl.51zmt.top/dl/e.xml"
     },
     {
