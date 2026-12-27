@@ -1,0 +1,99 @@
+{
+  "spider": "",
+  "sites": [
+    {
+      "key": "juliang",
+      "name": "巨量",
+      "type": 1,
+      "api": "http://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": [
+        "电影",
+        "电视剧",
+        "综艺",
+        "动漫",
+        "短剧",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "纪录片"
+      ]
+    },
+    {
+      "key": "zy360",
+      "name": "360",
+      "type": 1,
+      "api": "http://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": [
+        "国产动漫",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "国产剧",
+        "纪录片",
+        "恐怖片",
+        "剧情片",
+        "战争片"
+      ]
+    },
+    {
+      "key": "tyapi",
+      "name": "天涯",
+      "type": 1,
+      "api": "http://tyyszyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": [
+        "国产动漫",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "国产剧",
+        "纪录片",
+        "恐怖片",
+        "剧情片",
+        "战争片"
+      ]
+    },
+    {
+      "key": "feifan",
+      "name": "非凡",
+      "type": 1,
+      "api": "http://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": [
+        "国产动漫",
+        "短剧",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "国产剧",
+        "动漫片",
+        "恐怖片",
+        "剧情片"
+      ]
+    }
+  ],
+  "lives": [
+    {
+      "name": "精选直播-CCTV全套卫视",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/CyberStone666/tv-live-sources@1a3d2f9fc541ba04f67ac34145880ca1e29a69fb/tv_live.m3u",
+      "epg": "https://dl.51zmt.top/dl/e.xml"
+    },
+    {
+      "name": "备用直播-全网台",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.m3u",
+      "epg": "https://dl.51zmt.top/dl/e.xml"
+    }
+  ]
+}
